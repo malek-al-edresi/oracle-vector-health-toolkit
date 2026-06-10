@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Oracle Vector Health Toolkit
+# Oracle Vector Health Toolkit
 
 **A robust, open-source PL/SQL package for administering Oracle Database 23ai and 26ai Vector Search environments.**
 
@@ -16,20 +16,20 @@
 
 </div>
 
-## 📑 Table of Contents
-- [Overview](#-overview)
-- [Features](#-features)
-- [Architecture](#-architecture)
-- [Installation](#-installation)
-- [Quick Start Configuration](#-quick-start-configuration)
-- [Usage Guide](#-usage-guide)
+## Table of Contents
+- [Overview](#overview)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Installation](#installation)
+- [Quick Start Configuration](#quick-start-configuration)
+- [Usage Guide](#usage-guide)
   - [1. Running Diagnostics](#1-running-diagnostics)
   - [2. Refreshing Vectors](#2-refreshing-vectors)
-- [Roadmap](#-roadmap)
+- [Roadmap](#roadmap)
 
 ---
 
-## 🚀 Overview
+## Overview
 
 Managing massive Retrieval-Augmented Generation (RAG) vector embeddings requires constant monitoring to prevent "silent failures" where vectors are missing or dimensions don't match the expected AI model outputs. 
 
@@ -37,17 +37,17 @@ The **Oracle Vector Health Toolkit** solves this by providing a unified, metadat
 
 ---
 
-## ✨ Features
+## Features
 
-- ⚙️ **Generic Configuration Layer**: Connect the toolkit to *any* application table using the `VHT_CONFIG` metadata table. No hardcoded logic.
-- 🔄 **Automated Embedding Refresh**: Safely regenerates missing vectors with auto-commit batching to prevent transaction locks.
-- 📏 **Vector Dimension Validation**: Continuously monitors vector attributes against expected dimension constraints (e.g., E5-small `384` dims).
-- ⚡ **Vector Index Verification**: Ensures your high-dimensional data is backed by an active vector index to preserve millisecond RAG performance.
-- 📈 **Diagnostic Reporting**: Generates a fast, human-readable health score summarizing vector data integrity.
+- **Generic Configuration Layer**: Connect the toolkit to *any* application table using the `VHT_CONFIG` metadata table. No hardcoded logic.
+- **Automated Embedding Refresh**: Safely regenerates missing vectors with auto-commit batching to prevent transaction locks.
+- **Vector Dimension Validation**: Continuously monitors vector attributes against expected dimension constraints (e.g., E5-small `384` dims).
+- **Vector Index Verification**: Ensures your high-dimensional data is backed by an active vector index to preserve millisecond RAG performance.
+- **Diagnostic Reporting**: Generates a fast, human-readable health score summarizing vector data integrity.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 graph TD
@@ -61,7 +61,7 @@ graph TD
 
 ---
 
-## 💻 Installation
+## Installation
 
 Run the installation script as a privileged database user in an **Oracle 23ai** or **26ai** environment. This will create the configuration table and compile the package.
 
@@ -72,7 +72,7 @@ sqlplus sys/password@//localhost:1521/FREEPDB1 as sysdba @install.sql
 
 ---
 
-## 🔧 Quick Start Configuration
+## Quick Start Configuration
 
 Add your target vector tables to the `VHT_CONFIG` table. The toolkit will automatically discover them during health checks and refresh operations.
 
@@ -97,7 +97,7 @@ COMMIT;
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### 1. Running Diagnostics
 
@@ -115,7 +115,7 @@ END;
 /
 ```
 
-#### 📸 Diagnostic Report Screenshot (Terminal Output)
+#### Diagnostic Report Screenshot
 
 ![Health Diagnostic Terminal Output](./Screenshot_20260610_042311.png)
 
@@ -133,7 +133,7 @@ END;
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] **Multi-Schema Support**: Cross-schema monitoring via Database Links / Proxy Auth.
 - [ ] **APEX Dashboard Integration**: Plug-and-play Oracle APEX dashboard application.
@@ -142,6 +142,6 @@ END;
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
