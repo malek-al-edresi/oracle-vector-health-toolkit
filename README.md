@@ -131,6 +131,10 @@ END;
 /
 ```
 
+#### Refresh Execution Screenshot
+
+![Refreshing Vectors Terminal Output](./Screenshot_20260610_043552.png)
+
 ---
 
 ## Roadmap
