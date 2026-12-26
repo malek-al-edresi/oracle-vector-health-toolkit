@@ -1,0 +1,9 @@
+# Packaged skill archives
+dist/
+*.zip
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
